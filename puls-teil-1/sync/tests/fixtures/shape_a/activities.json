@@ -1,0 +1,21 @@
+[
+ {
+  "activityId": 123456789,
+  "startTimeGMT": "2026-11-28 16:03:21",
+  "startTimeLocal": "2026-11-28 17:03:21",
+  "activityName": "Krafttraining",
+  "activityType": {
+   "typeKey": "strength_training"
+  },
+  "duration": 3600.5,
+  "averageHR": 118,
+  "maxHR": 165,
+  "calories": 420,
+  "distance": 0.0,
+  "hrTimeInZone_1": 600.0,
+  "hrTimeInZone_2": 1200.0,
+  "hrTimeInZone_3": 900.0,
+  "hrTimeInZone_4": 300.0,
+  "hrTimeInZone_5": 0.0
+ }
+]
