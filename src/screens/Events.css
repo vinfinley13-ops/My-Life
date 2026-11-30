@@ -1,0 +1,28 @@
+/* Ereignisse: Liste und Formular */
+.events__cols { align-items: start; }
+.events__flash { padding: 0 var(--sp-1); }
+.events__row { align-items: center; }
+.events__title { display: block; overflow-wrap: anywhere; }
+.events__sub { display: block; line-height: 1.35; }
+.events__note-preview { display: block; color: var(--text-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.events__form { display: flex; flex-direction: column; gap: var(--sp-4); }
+.events__types { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-2); }
+@media (min-width: 480px) { .events__types { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.events__type {
+  --ev-color: var(--text-2);
+  display: flex; align-items: center; gap: var(--sp-2); min-height: 48px; padding: 0 var(--sp-3);
+  border-radius: var(--radius-sm); background: var(--surface-2); border: 1px solid var(--border); color: var(--text-2);
+  font-size: var(--fs-sm); font-weight: var(--fw-semi); text-align: left; transition: border-color 0.15s, background 0.15s;
+}
+.events__type svg { flex: none; color: var(--ev-color); }
+.events__type:hover:not(.is-on) { border-color: #3A3E49; }
+.events__type.is-on { color: var(--text); border-color: var(--ev-color); background: color-mix(in srgb, var(--ev-color) 16%, var(--surface-2)); }
+.events__dates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); }
+@media (max-width: 380px) { .events__dates { grid-template-columns: minmax(0, 1fr); } }
+.events__clear { margin-top: calc(-1 * var(--sp-3)); }
+.events__textarea { min-height: 88px; padding: var(--sp-3) var(--sp-4); line-height: 1.4; resize: vertical; font-family: var(--font); }
+.events__actions { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.events__actions .btn { flex: 1 1 140px; }
+.events__delete { flex-basis: 100% !important; }
+.events__confirm { padding: var(--sp-4); border-radius: var(--radius-sm); background: color-mix(in srgb, var(--alert) 10%, var(--surface-2)); border: 1px solid color-mix(in srgb, var(--alert) 40%, transparent); display: flex; flex-direction: column; gap: var(--sp-3); }

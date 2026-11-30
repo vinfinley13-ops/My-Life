@@ -1,0 +1,7 @@
+/* Trends (Präfix .trends). */
+.trends__sum { font-size: var(--fs-sm); font-weight: var(--fw-semi); color: var(--text); }
+.trends__empty { padding: var(--sp-3) 0; }
+.trends__legend { display: flex; flex-wrap: wrap; gap: var(--sp-1) var(--sp-4); margin: var(--sp-3) 0 0; font-size: var(--fs-xs); color: var(--text-2); }
+.trends__legend > span { display: inline-flex; align-items: center; gap: 6px; }
+.trends__seg { max-width: 460px; }
+.trends__legend .dot + .dot { margin-left: -2px; }

@@ -1,0 +1,46 @@
+/* Coaching: Strain-Ziel und Schlafplaner */
+.coaching__cols { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); align-items: start; }
+.coaching__col { display: flex; flex-direction: column; gap: var(--sp-4); min-width: 0; }
+@media (min-width: 1024px) {
+  .coaching__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-5); }
+  .coaching__col { gap: var(--sp-5); }
+}
+
+.coaching__target { display: flex; align-items: flex-end; justify-content: space-between; gap: var(--sp-3); flex-wrap: wrap; margin-bottom: var(--sp-4); }
+.coaching__rec { display: inline-flex; align-items: center; gap: var(--sp-2); font-size: var(--fs-sm); color: var(--text-2); }
+.coaching__rec strong { color: var(--text); }
+.coaching__meter { position: relative; height: 14px; border-radius: 7px; background: var(--ring-track); }
+.coaching__corridor { position: absolute; top: 0; bottom: 0; border-radius: 7px; background: color-mix(in srgb, var(--strain) 32%, transparent); border: 1px solid color-mix(in srgb, var(--strain) 75%, transparent); }
+.coaching__fill { position: absolute; left: 0; top: 3px; bottom: 3px; min-width: 3px; border-radius: 4px; background: var(--strain); transition: width 0.8s var(--ease); }
+.coaching__scale { display: flex; justify-content: space-between; margin-top: 4px; font-size: var(--fs-xs); color: var(--text-3); font-variant-numeric: tabular-nums; }
+.coaching__now { display: flex; align-items: center; gap: var(--sp-4); margin-top: var(--sp-4); }
+.coaching__now > div { flex: none; }
+.coaching__status { flex: 1 1 auto; min-width: 0; font-size: var(--fs-sm); color: var(--text); line-height: 1.4; }
+.coaching__zonetext { margin-top: var(--sp-4); padding: var(--sp-1) 0 var(--sp-1) var(--sp-3); border-left: 3px solid var(--border); color: var(--text); }
+
+.coaching__zones { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--sp-2); }
+.coaching__zone { display: flex; gap: var(--sp-3); padding: var(--sp-3); border-radius: var(--radius-sm); border: 1px solid transparent; }
+.coaching__zone.is-current { background: var(--surface-2); border-color: var(--border); }
+.coaching__zonebar { flex: none; width: 4px; border-radius: 2px; }
+.coaching__zonebody { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.coaching__zonehead { display: flex; align-items: center; flex-wrap: wrap; gap: var(--sp-2); }
+
+.coaching__goals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-2); }
+.coaching__goal {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 84px; padding: var(--sp-2);
+  border-radius: var(--radius-sm); background: var(--surface-2); border: 1px solid var(--border); text-align: center;
+  transition: border-color 0.15s, background 0.15s;
+}
+.coaching__goal:hover:not(.is-on) { border-color: #3A3E49; }
+.coaching__goal.is-on { border-color: var(--sleep); background: color-mix(in srgb, var(--sleep) 16%, var(--surface-2)); }
+.coaching__goal-pct { font-weight: var(--fw-bold); font-size: var(--fs-md); }
+.coaching__goal-name { font-size: var(--fs-xs); color: var(--text-2); line-height: 1.2; }
+.coaching__goal-bed { font-size: var(--fs-lg); font-weight: var(--fw-semi); color: var(--text); margin-top: 2px; }
+.coaching__goal.is-on .coaching__goal-bed { color: var(--sleep-rem); }
+
+.coaching__result { margin-top: var(--sp-5); padding: var(--sp-4); border-radius: var(--radius); text-align: center; background: color-mix(in srgb, var(--sleep) 12%, var(--surface-2)); border: 1px solid color-mix(in srgb, var(--sleep) 35%, transparent); }
+.coaching__bedtime { font-size: 56px; color: var(--sleep-rem); margin: var(--sp-2) 0; }
+
+.coaching__facts { display: flex; flex-direction: column; margin-top: var(--sp-4); border-top: 1px solid var(--border); }
+.coaching__fact { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-4); padding: var(--sp-3) 0; border-bottom: 1px solid var(--border); }
+.coaching__fact-text { min-width: 0; display: flex; flex-direction: column; gap: 2px; }

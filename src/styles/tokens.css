@@ -1,0 +1,34 @@
+/* Design-Tokens (SPEC 6.4). Dunkles Farbschema, Palette und Maße wie in der Spezifikation. */
+:root {
+  --bg: #0B0B0D; --surface: #16171B; --surface-2: #1F2127; --border: #2A2D35;
+  --text: #F3F4F6; --text-2: #A4A9B4;
+  /* ABWEICHUNG von SPEC 6.4: Spec-Wert #6C717C erreicht auf --surface nur 3,7 : 1 und verletzt die Regel
+     "Kontrast Text/Hintergrund >= 4,5 : 1" (6.4). --text-3 ist für Text deshalb auf #868C97 (5,3 : 1) angehoben;
+     der Spec-Wert bleibt als --text-3-spec für rein dekorative Elemente (Gitterlinien, Platzhalter) erhalten. */
+  --text-3: #868C97;
+  --rec-green: #1FD67A; --rec-yellow: #F5C431; --rec-red: #FF4B4B;
+  --strain: #2E8BFF; --strain-dim: #17457F;
+  --sleep: #8B7BFF; --sleep-deep: #5A48E0; --sleep-rem: #B4A8FF; --sleep-light: #6F82C9; --sleep-awake: #8A8F99;
+  --stress: #FF8A3D; --warn: #FF8A3D; --alert: #FF4B4B; --ok: #1FD67A;
+  --event-exam: #F5C431; --event-competition: #2E8BFF; --event-travel: #3CC8C8; --event-illness: #FF4B4B; --event-other: #A4A9B4;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --fs-hero: 44px; --fs-xl: 28px; --fs-lg: 20px; --fs-md: 16px; --fs-sm: 13px; --fs-xs: 11px;
+  --fw-bold: 700; --fw-semi: 600; --fw-reg: 400;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px; --sp-6: 32px;
+  --radius: 16px; --radius-sm: 10px;
+  --ring-stroke: 9px; --ring-track: #24262D;
+}
+
+/* Ergänzungen (nicht Teil von SPEC 6.4, aus der Palette abgeleitet) */
+:root {
+  --text-3-spec: #6C717C;
+  --surface-3: #272A32;
+  --zone-0: #2A2D35; --zone-1: #17457F; --zone-2: #1F62B8; --zone-3: #2E8BFF; --zone-4: #6FB1FF; --zone-5: #C4E1FF;
+  --heat-strain-1: #1B3552; --heat-strain-2: #17457F; --heat-strain-3: #1F62B8; --heat-strain-4: #2E8BFF; --heat-strain-5: #8CC4FF;
+  --heat-sleep-1: #2A2761; --heat-sleep-2: #3E378F; --heat-sleep-3: #5A48E0; --heat-sleep-4: #8B7BFF; --heat-sleep-5: #C9C1FF;
+  --nav-h: 64px;
+  --sidebar-w: 240px;
+  --content-max: 1100px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-sheet: 0 -12px 48px rgba(0, 0, 0, 0.55);
+}

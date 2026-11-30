@@ -1,0 +1,26 @@
+/* Health & Stress */
+.health__cols { align-items: start; }
+.health__intro { margin-bottom: var(--sp-3); line-height: 1.45; }
+.health__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.health__row { display: flex; flex-direction: column; gap: var(--sp-2); padding: var(--sp-4) 0; border-top: 1px solid var(--border); }
+.health__row:first-child { border-top: 0; padding-top: var(--sp-1); }
+.health__top { display: flex; align-items: center; gap: var(--sp-3); }
+.health__icon { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, currentColor 16%, transparent); border: 1px solid color-mix(in srgb, currentColor 40%, transparent); }
+.health__icon--warn svg, .health__icon--alert svg { stroke-width: 2.4; }
+.health__name { display: flex; flex-direction: column; gap: 2px; flex: 1 1 auto; min-width: 0; }
+.health__status { font-size: var(--fs-sm); font-weight: var(--fw-semi); }
+.health__value { font-size: 28px; font-weight: var(--fw-bold); letter-spacing: -0.03em; line-height: 1; white-space: nowrap; }
+.health__value .unit { font-size: var(--fs-sm); }
+.health__range strong { color: var(--text); font-weight: var(--fw-semi); }
+.health__dir { line-height: 1.4; }
+.health__disclaimer { display: flex; gap: var(--sp-2); align-items: flex-start; margin-top: var(--sp-2); padding: var(--sp-3); border-radius: var(--radius-sm); background: var(--surface-2); color: var(--text-2); font-size: var(--fs-sm); line-height: 1.4; }
+.health__disclaimer svg { flex: none; margin-top: 2px; }
+
+.health__levels { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-1) var(--sp-1); margin-top: var(--sp-3); font-size: var(--fs-sm); color: var(--text-2); }
+.health__level { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 999px; border: 1px solid transparent; }
+.health__level.is-on { color: var(--text); border-color: var(--border); background: var(--surface-2); font-weight: var(--fw-semi); }
+.health__minutes { display: flex; align-items: center; gap: var(--sp-4); margin-top: var(--sp-4); padding: var(--sp-3) 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.health__minutes > div { flex: none; }
+.health__minutes p { flex: 1 1 auto; min-width: 0; line-height: 1.4; }
+.health__sub { margin: var(--sp-4) 0 var(--sp-2); }
+.health__overall { margin-bottom: var(--sp-3); }
