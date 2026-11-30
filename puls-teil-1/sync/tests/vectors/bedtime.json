@@ -1,9 +1,0 @@
-{
-  "description": "Gemeinsame Testvektoren fuer bedtime(wake, need_min, goal_pct, efficiency): Bettzeit = Weckzeit - need*goal/100/eff, auf 5 Minuten abgerundet (frueher), modulo 24 h. Python: sync/scoring.py bedtime(); TypeScript: web/src/lib/sleepPlanner.ts. Rechenreihenfolge: need * goal / 100 / eff (IEEE-Doubles).",
-  "vectors": [
-    {"name": "P13", "wake": "06:30", "need_min": 480, "goal_pct": 100, "efficiency": 0.92, "expected": "21:45"},
-    {"name": "wochenende_85", "wake": "08:30", "need_min": 450, "goal_pct": 85, "efficiency": 0.9, "expected": "01:25"},
-    {"name": "erholt_genug_70", "wake": "06:00", "need_min": 540, "goal_pct": 70, "efficiency": 0.85, "expected": "22:35"},
-    {"name": "abrunden_vor_mitternacht", "wake": "05:45", "need_min": 495, "goal_pct": 100, "efficiency": 0.88, "expected": "20:20"}
-  ]
-}

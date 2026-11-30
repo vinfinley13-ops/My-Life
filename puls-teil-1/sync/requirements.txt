@@ -1,4 +1,0 @@
-garmin-connect-personal-api-python==1.1.0
-requests>=2.31,<3
-pytest>=8,<10  # dev: nur fuer sync/tests, im Sync-Lauf unbenutzt
-PyYAML>=6,<7  # dev: nur fuer sync/tests/test_workflows.py (ohne PyYAML wird der Test uebersprungen)
