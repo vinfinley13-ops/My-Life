@@ -1,0 +1,145 @@
+{
+ "daily_summaries": {
+  "data": [
+   {
+    "calendarDate": "2026-11-28",
+    "movement": {
+     "steps": -5,
+     "distance": "viel"
+    },
+    "heartRate": {
+     "restingValue": 3
+    },
+    "calories": {
+     "active": "x"
+    },
+    "bodyBattery": {
+     "lowest": 150,
+     "highest": -3
+    },
+    "stress": {
+     "average": -1
+    }
+   }
+  ]
+ },
+ "sleep": {
+  "dailySleepDTO": {
+   "sleepTimeSeconds": 99999999999,
+   "deepSleepSeconds": -10,
+   "lightSleepSeconds": "abc",
+   "sleepStartTimestampGMT": "kein-datum",
+   "sleepEndTimestampGMT": 12,
+   "sleepScores": {
+    "overall": {
+     "value": 500
+    }
+   },
+   "averageRespirationValue": 999,
+   "averageSpO2Value": 120,
+   "lowestSpO2Value": 10
+  },
+  "avgOvernightHrv": 5000,
+  "restingHeartRate": 400
+ },
+ "hrv_summaries": {
+  "hrvSummaries": [
+   {
+    "calendarDate": "2026-11-28",
+    "lastNightAvg": 5000,
+    "weeklyAvg": "x",
+    "status": 5
+   }
+  ]
+ },
+ "heart_rate": {
+  "restingHeartRate": 3,
+  "heartRateValues": [
+   [
+    1,
+    70
+   ],
+   [
+    "x",
+    70
+   ],
+   [
+    1795820400000,
+    999
+   ],
+   [
+    1795820400000,
+    -5
+   ],
+   null,
+   "z",
+   [
+    1795820400000
+   ]
+  ]
+ },
+ "daily_stress": {
+  "stressValuesArray": [
+   [
+    1795820400000,
+    -1
+   ],
+   [
+    1795820400000,
+    -2
+   ],
+   [
+    1795820400000,
+    500
+   ],
+   [
+    "x",
+    1
+   ],
+   null
+  ]
+ },
+ "body_battery": [
+  {
+   "date": "kein-datum",
+   "charged": 1
+  },
+  {
+   "date": "2026-11-28",
+   "bodyBatteryValuesArray": "x"
+  }
+ ],
+ "activities": [
+  {
+   "startTimeGMT": "2026-11-28 16:03:21"
+  },
+  {
+   "activityId": -1
+  },
+  {
+   "activityId": 5,
+   "startTimeGMT": 5
+  },
+  "x"
+ ],
+ "spo2": {
+  "averageSpO2": 5,
+  "lowestSpO2": 200
+ },
+ "vo2max": [
+  {
+   "calendarDate": "2026-11-28",
+   "generic": {
+    "vo2MaxPreciseValue": 500
+   }
+  }
+ ],
+ "fitness_age": {
+  "fitnessAge": -4
+ },
+ "heart_rate_zones": [
+  {
+   "maxHeartRateUsed": 20
+  }
+ ]
+}

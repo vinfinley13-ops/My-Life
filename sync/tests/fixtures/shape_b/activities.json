@@ -1,0 +1,15 @@
+{
+ "activityList": [
+  {
+   "activityId": "123456789",
+   "startTimeLocal": "2026-11-28 17:03:21",
+   "title": "Krafttraining",
+   "activityType": "strength_training",
+   "elapsedDuration": 3600500,
+   "avgHr": "118",
+   "maxHr": 165,
+   "calories": 420,
+   "distance": 0
+  }
+ ]
+}

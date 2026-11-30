@@ -1,0 +1,16 @@
+{
+ "summaries": [
+  {
+   "calendarDate": "2026-11-27",
+   "lastNightAverage": 63.2,
+   "weeklyAvg": 64.0,
+   "status": "BALANCED"
+  },
+  {
+   "calendarDate": "2026-11-28",
+   "lastNightAverage": "66.37",
+   "weeklyAvg": 64.9,
+   "status": "BALANCED"
+  }
+ ]
+}

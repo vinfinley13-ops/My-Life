@@ -1,0 +1,24 @@
+{
+ "data": [
+  {
+   "date": "2026-11-27",
+   "totalSteps": "9120",
+   "totalDistanceMeters": "6800",
+   "restingHeartRate": "52",
+   "activeKilocalories": 640,
+   "bodyBatteryLowestValue": 25,
+   "bodyBatteryHighestValue": 87,
+   "averageStressLevel": "28"
+  },
+  {
+   "date": "2026-11-28",
+   "totalSteps": "11873",
+   "totalDistanceMeters": "8450",
+   "restingHeartRate": "51",
+   "activeKilocalories": 720,
+   "bodyBatteryLowestValue": 22,
+   "bodyBatteryHighestValue": 91,
+   "averageStressLevel": "31"
+  }
+ ]
+}

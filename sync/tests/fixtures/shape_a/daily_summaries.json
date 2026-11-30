@@ -1,0 +1,44 @@
+{
+ "data": [
+  {
+   "calendarDate": "2026-11-27",
+   "movement": {
+    "steps": 9120,
+    "distance": 6800
+   },
+   "heartRate": {
+    "restingValue": 52
+   },
+   "calories": {
+    "active": 640
+   },
+   "bodyBattery": {
+    "lowest": 25,
+    "highest": 87
+   },
+   "stress": {
+    "average": 28
+   }
+  },
+  {
+   "calendarDate": "2026-11-28",
+   "movement": {
+    "steps": 11873,
+    "distance": 8450
+   },
+   "heartRate": {
+    "restingValue": 51
+   },
+   "calories": {
+    "active": 720
+   },
+   "bodyBattery": {
+    "lowest": 22,
+    "highest": 91
+   },
+   "stress": {
+    "average": 31
+   }
+  }
+ ]
+}
